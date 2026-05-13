@@ -1,12 +1,19 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <ModMetaData>
-    <name>Remove-Bad-Hygiene-Wiki</name>
+    <name>Remove Bad Hygiene Wiki</name>
     <author>ferny</author>
     <packageId>ferny.RemoveBadHygieneWiki</packageId>
     <description></description>
     <supportedVersions>
         <li>1.6</li>
     </supportedVersions>
+	<modDependencies>
+		<li>
+			<packageId>dubwise.dubsbadhygiene</packageId>
+			<displayName>Dubs Bad Hygiene</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/836308268</steamWorkshopUrl>
+		</li>
+	</modDependencies>
     <loadAfter>
         <li>Ludeon.RimWorld</li>
         <li>Ludeon.RimWorld.Royalty</li>
@@ -14,6 +21,7 @@
         <li>Ludeon.RimWorld.Biotech</li>
         <li>Ludeon.RimWorld.Anomaly</li>
         <li>Ludeon.RimWorld.Odyssey</li>
+        <li>dubwise.dubsbadhygiene</li>
         <li>brrainz.harmony</li>
     </loadAfter>
 </ModMetaData>
