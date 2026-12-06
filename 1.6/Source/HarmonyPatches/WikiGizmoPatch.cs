@@ -10,7 +10,7 @@ namespace RemoveBadHygieneWiki
     {
         static Startup()
         {
-            new Harmony("RemoveBadHygieneWikiMod").PatchAll();
+            new Harmony("RemoveBadHygieneWikiMod").PatchAll(System.Reflection.Assembly.GetExecutingAssembly());
         }
     }
 
